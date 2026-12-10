@@ -1,0 +1,17 @@
+{
+	"name": "ls_sql_db",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "devhealtcareserver.database.windows.net",
+			"database": "devhealthcareDB",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "user",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDY5MDc3MTg2LUIyQjAtNEQ3My1CRjU5LTkxQzNFNTEzQjU5Ml82ZTQ4M2U3ZS0zZTMxLTQxNzYtYWJhMi02YTE3YjczZTBiMWIiDQp9"
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"name": "devadfhealthcare",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "westus3",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6f06bada-dcd3-4922-aa94-3d6c5379dbd3",
+		"tenantId": "cd54bf4c-feba-4309-a6aa-ac01fb4e71cd"
+	}
+}
