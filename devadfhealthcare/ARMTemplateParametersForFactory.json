@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "devadfhealthcare"
+		},
+		"ls_adb_accessToken": {
+			"value": ""
+		},
+		"ls_adls_accountKey": {
+			"value": ""
+		},
+		"ls_sql_db_password": {
+			"value": ""
+		},
+		"ls_adb_properties_typeProperties_existingClusterId": {
+			"value": "1204-021737-iaf8g79j"
+		},
+		"ls_adls_properties_typeProperties_url": {
+			"value": "https://test90010.dfs.core.windows.net/"
+		},
+		"ls_sql_db_properties_typeProperties_server": {
+			"value": "devhealtcareserver.database.windows.net"
+		},
+		"ls_sql_db_properties_typeProperties_database": {
+			"value": "devhealthcareDB"
+		},
+		"ls_sql_db_properties_typeProperties_userName": {
+			"value": "user"
+		}
+	}
+}
